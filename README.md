@@ -45,5 +45,4 @@
 ## Estatísticas
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=ThiagoAlmeida011&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ThiagoAlmeida011&layout=compact&theme=tokyonight" />
-</p>
+
